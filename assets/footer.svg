@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170">
+<defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#07070a"/><stop offset="1" stop-color="#7a7a86"/></linearGradient></defs>
+<path fill="url(#w)" opacity="0.35" d="M0 92 C250 62 500 122 750 92 S1000 77 1000 92 V170 H0Z"><animate attributeName="d" values="M0 92 C250 62 500 122 750 92 S1000 77 1000 92 V170 H0Z;M0 92 C250 122 500 62 750 92 S1000 107 1000 92 V170 H0Z;M0 92 C250 62 500 122 750 92 S1000 77 1000 92 V170 H0Z" dur="7s" repeatCount="indefinite"/></path>
+<path fill="url(#w)" opacity="0.6" d="M0 112 C250 82 500 142 750 112 S1000 97 1000 112 V170 H0Z"><animate attributeName="d" values="M0 112 C250 82 500 142 750 112 S1000 97 1000 112 V170 H0Z;M0 112 C250 142 500 82 750 112 S1000 127 1000 112 V170 H0Z;M0 112 C250 82 500 142 750 112 S1000 97 1000 112 V170 H0Z" dur="5s" repeatCount="indefinite"/></path>
+<path fill="url(#w)" opacity="1" d="M0 132 C250 106 500 158 750 132 S1000 119 1000 132 V170 H0Z"><animate attributeName="d" values="M0 132 C250 106 500 158 750 132 S1000 119 1000 132 V170 H0Z;M0 132 C250 158 500 106 750 132 S1000 145 1000 132 V170 H0Z;M0 132 C250 106 500 158 750 132 S1000 119 1000 132 V170 H0Z" dur="9s" repeatCount="indefinite"/></path>
+<circle cx="895" cy="80" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="170" cy="37" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="249" cy="78" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="4s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="101" cy="76" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="5s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="282" cy="38" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="5s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="956" cy="31" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="4s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="189" cy="48" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="3s" begin="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="938" cy="73" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="3s" begin="2.1s" repeatCount="indefinite"/></circle>
+<circle cx="240" cy="74" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="223" cy="76" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="5s" begin="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="308" cy="72" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="2s" begin="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="703" cy="62" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="5s" begin="3.3s" repeatCount="indefinite"/></circle>
+<circle cx="796" cy="73" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="3s" begin="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="892" cy="77" r="1.5" fill="#fff"><animate attributeName="opacity" values="0;1;0" dur="4s" begin="3.9s" repeatCount="indefinite"/></circle>
+<text x="500" y="40" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">Thanks for stopping by.</text>
+<text x="500" y="64" text-anchor="middle" font-family="Fira Code,JetBrains Mono,Consolas,Menlo,monospace" font-size="13" letter-spacing="3" fill="#9a9aa6">KEEP BUILDING<tspan fill="#fff">_</tspan></text>
+</svg>
